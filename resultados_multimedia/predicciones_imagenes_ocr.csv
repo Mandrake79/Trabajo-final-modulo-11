@@ -1,0 +1,13 @@
+﻿imagen,curso,texto_ocr,sentimiento_real,sentimiento_pred,conf_sent,aspecto_real,aspecto_pred,conf_asp,acierto_doble
+IMG-001_COM-08305.jpg,Python,u pd ood,positivo,positivo,0.3809,ejercicios,ejercicios,0.2297,True
+IMG-002_COM-08306.jpg,Python,Hqkad Jly Mof Lane,positivo,positivo,0.3809,ejercicios,ejercicios,0.2297,True
+IMG-003_COM-08307.jpg,Estadística,ua,positivo,positivo,0.3809,plataforma,ejercicios,0.2297,False
+IMG-004_COM-08308.jpg,Excel,HamaeLod,positivo,positivo,0.3809,evaluacion,ejercicios,0.2297,False
+IMG-005_COM-08303.jpg,Estadística,Dx,negativo,positivo,0.3809,evaluacion,ejercicios,0.2297,False
+IMG-006_COM-08310.jpg,Excel,"Después de cursar Excel, las explicaciones fueron confusas. Lo comprobé en el módulo de fórmulas y referencias.",negativo,negativo,0.7748,explicaciones,explicaciones,0.8263,True
+IMG-007_COM-08311.jpg,Inglés,bamaor,negativo,positivo,0.3809,plataforma,ejercicios,0.2297,False
+IMG-008_COM-08318.jpg,Bases de datos,"En la formación de Bases de datos, las guías contenían errores. Mi experiencia corresponde al tema de consultas SQL.",negativo,negativo,0.7819,materiales,materiales,0.8039,True
+IMG-009_COM-08304.jpg,Estadística,banoon,neutro,positivo,0.3809,explicaciones,ejercicios,0.2297,False
+IMG-010_COM-08312.jpg,Programación,"Mi opinión sobre Programación, la explicación cubrió los contenidos anunciados. Esta opinión se refiere al contenido de pruebas de código.",neutro,neutro,0.7276,explicaciones,explicaciones,0.7439,True
+IMG-011_COM-08313.jpg,Inglés,Ha Lao Jnw,neutro,positivo,0.3809,plataforma,ejercicios,0.2297,False
+IMG-012_COM-08316.jpg,Inteligencia artificial,Dx,neutro,positivo,0.3809,explicaciones,ejercicios,0.2297,False
